@@ -1,0 +1,25 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database and JWT configuration
+**/application.properties
+
+# Build files
+**/target/
+**/build/
+**/node_modules/
+**/dist/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
